@@ -51,3 +51,4 @@ Be quick, analyze the visuals, provide the score!
     tools=[get_available_images, analyze_drone_images, score_drone_analysis]
 )
 
+

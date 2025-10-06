@@ -172,3 +172,4 @@ def get_available_images(scenario_folder: str) -> str:
     
     return f"Found {len(images)} images in {scenario_folder}: {', '.join(images)}"
 
+

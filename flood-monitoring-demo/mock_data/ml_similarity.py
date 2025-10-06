@@ -117,3 +117,4 @@ def _generate_recommendation(match: dict, similarity: float) -> str:
     else:
         return f"ℹ️ Limited similarity to historical events. Standard monitoring protocols apply."
 
+

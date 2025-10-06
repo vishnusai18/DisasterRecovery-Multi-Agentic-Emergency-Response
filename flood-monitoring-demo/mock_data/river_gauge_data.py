@@ -189,3 +189,4 @@ if __name__ == "__main__":
     score = calculate_river_gauge_score(data)
     print(f"\nRiver Gauge Score: {score}/20")
 
+

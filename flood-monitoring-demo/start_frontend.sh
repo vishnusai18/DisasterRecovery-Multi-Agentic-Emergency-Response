@@ -9,3 +9,4 @@ echo ""
 
 streamlit run app/frontend.py
 
+
