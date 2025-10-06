@@ -105,7 +105,7 @@ export GOOGLE_CLOUD_PROJECT="your-project-id"
 The startup script automatically handles everything: venv creation, dependency installation, and service startup!
 
 ```bash
-cd /Users/parichaypothepalli/Downloads/agent-starter-pack
+cd /Users/vishnu/Downloads/agent-starter-pack
 ./start_demo.sh
 ```
 
@@ -126,7 +126,7 @@ If you prefer to set up manually:
 #### **Step 1: Install Dependencies**
 
 ```bash
-cd /Users/parichaypothepalli/Downloads/agent-starter-pack/flood-monitoring-demo
+cd /Users/vishnu/Downloads/agent-starter-pack/flood-monitoring-demo
 
 # Create virtual environment
 python3 -m venv venv
